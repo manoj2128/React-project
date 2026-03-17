@@ -1,0 +1,110 @@
+/* .p1 {
+    color: blue;
+}
+
+.hre {
+    color: aliceblue;
+} */
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+.user-login {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+  background-image:url('/src/assets/image/joker.jfif') ;
+  background-size:cover ;
+  
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  color: white;
+  font-size: 20px;
+
+}
+.form input{
+    outline: none;
+    border-radius: 5px;
+    border: none;
+    padding: 7px;
+
+    
+}
+.chek{
+  display: flex;
+padding: 5px;
+gap: 20px;
+font-size:medium ;
+align-items: center;
+}
+
+    .in{
+    width: 15x;
+    height: 15px;
+    border: none;
+    display: flex;
+    align-items: center ;
+    gap: 10px;
+
+}
+.user-login img{
+    width: 100%;
+    height: 100vh;
+}
+
+.form{
+    border: 2px solid rgb(255, 255, 255);
+    margin: 12px;
+    padding: 40px;
+background-color: rgba(186, 85, 211, 0.082);
+      /* display: flex;
+      flex-direction: column; */
+
+      border-radius: 10px;
+
+font-size: larger;
+}
+.form h3{
+    font-size: 40px;
+    text-align: center;
+}
+.form button{
+    width: 100%;
+    border: none;
+   
+}
+.card{
+
+   transition:0.5s ease-in-out;
+}
+.card:hover {
+     transform: translateY(-10px);
+    background-color: aliceblue;
+    box-shadow: rgba(238, 55, 10, 0.815) 0px 13px 27px -5px, rgba(241, 7, 7, 0.863) 0px 8px 16px -8px;
+
+}
+
+.i{
+    color: yellow;
+    /* background-color: yellow; */
+}
+
+.btns{
+    width: 50px;
+    height: 50px;
+    border: 6px solid rgb(6, 7, 7);
+    background-color: rgb(255, 145, 0);
+    border-radius: 10px;
+    font-size: 20px;
+}
+.hs1{
+    color: aqua;
+
+    font-size:xx-large;
+}
